@@ -32,7 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add your solution URL here]
+- Solution URL: [https://www.frontendmentor.io/solutions/social-proof-section-using-flexbox-and-mobilefirst-coding-challenge-solution](https://www.frontendmentor.io/solutions/social-proof-section-using-flexbox-and-mobilefirst-coding-challenge-solution)
+
 - Live Site URL: [https://amalalmutairi0.github.io/social-proof-section/](https://amalalmutairi0.github.io/social-proof-section/)
 
 ## My process
