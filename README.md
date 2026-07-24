@@ -67,4 +67,4 @@ In future projects, I want to explore using CSS Grid for staggered layouts to co
 ## Author
 
 - Frontend Mentor - [@your-username](https://www.frontendmentor.io/profile/your-username)
-- GitHub - [your-username](https://github.com/your-username)
+- Live Site URL: [https://amalalmutairi0.github.io/social-proof-section/](https://amalalmutairi0.github.io/social-proof-section/)
