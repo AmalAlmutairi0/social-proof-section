@@ -33,7 +33,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Add your solution URL here]
-- Live Site URL: [Add your live site URL here]
+- Live Site URL: [https://amalalmutairi0.github.io/social-proof-section/](https://amalalmutairi0.github.io/social-proof-section/)
 
 ## My process
 
@@ -66,5 +66,5 @@ In future projects, I want to explore using CSS Grid for staggered layouts to co
 
 ## Author
 
-- Frontend Mentor - [@your-username](https://www.frontendmentor.io/profile/your-username)
+- Frontend Mentor - [@AmalAlmutairi0](https://www.frontendmentor.io/profile/AmalAlmutairi0)
 - Live Site URL: [https://amalalmutairi0.github.io/social-proof-section/](https://amalalmutairi0.github.io/social-proof-section/)
