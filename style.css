@@ -1,0 +1,251 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --very-dark-magenta: hsl(300, 43%, 22%);
+    --soft-pink: hsl(333, 80%, 67%);
+
+    --dark-grayish-magenta: hsl(303, 10%, 53%);
+    --light-grayish-magenta: hsl(300, 24%, 96%);
+    --white: hsl(0, 0%, 100%);
+}
+
+body {
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 1.5rem;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 15px;
+    overflow-x: hidden;
+}
+
+body::before,
+body::after {
+    content: "";
+    position: absolute;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+body::before {
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 250px;
+    background-image: url(./images/bg-pattern-top-mobile.svg);
+}
+
+body::after {
+    bottom: 0;
+    right: 0;
+    width: 250px;
+    height: 250px;
+    background-image: url(./images/bg-pattern-bottom-mobile.svg);
+}
+
+main {
+    width: 100%;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+}
+
+.hero-text h1 {
+    max-width: 12ch;
+    padding-bottom: 10px;
+    margin: 10px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--very-dark-magenta);
+}
+
+.hero-text p {
+    max-width: 46ch;
+    margin: 10px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--dark-grayish-magenta);
+}
+
+.rate-section {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+
+.rate-item {
+    list-style: none;
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--very-dark-magenta);
+    background-color: var(--light-grayish-magenta);
+}
+
+.rate-item .stars {
+    padding: 10px;
+}
+
+.cards-section {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    width: 100%;
+    padding: 15px;
+    margin: 5px;
+    border-radius: 10px;
+    line-height: 1.4rem;
+    color: white;
+    background-color: var(--very-dark-magenta);
+}
+
+.user-info {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px 10px;
+}
+
+.user-info img {
+    width: 50px;
+    border-radius: 50%;
+}
+
+.user-text {
+    text-align: center;
+    font-size: 0.7rem;
+}
+
+.user-text h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.user-text span {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--soft-pink);
+}
+
+.card p {
+    margin: 20px;
+    text-align: left;
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
+@media (min-width: 1100px) {
+    body::before {
+        width: 500px;
+        height: 500px;
+        background-image: url(./images/bg-pattern-top-desktop.svg);
+    }
+
+    body::after {
+        width: 500px;
+        height: 500px;
+        background-image: url(./images/bg-pattern-bottom-desktop.svg);
+    }
+
+    .hero {
+        flex-direction: row;
+    }
+
+    .hero-text {
+        align-items: flex-start;
+        text-align: left;
+        padding: 0;
+    }
+
+    .hero-text h1,
+    .hero-text p {
+        margin-left: 0;
+    }
+
+    .rate-section {
+        flex-direction: column;
+        width: 50%;
+        gap: 16px;
+    }
+
+    .rate-item {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        max-width: 440px;
+        padding: 18px 32px;
+        gap: 30px;
+    }
+
+    .rate-item:nth-child(1) {
+        align-self: flex-start;
+    }
+
+    .rate-item:nth-child(2) {
+        align-self: center;
+    }
+
+    .rate-item:nth-child(3) {
+        align-self: flex-end;
+    }
+
+    .cards-section {
+        flex-direction: row;
+        align-items: flex-start;
+        height: 300px;
+        margin-top: 70px;
+        gap: 30px;
+    }
+
+    .cards-section .card:nth-child(1) {
+        margin-top: 0;
+    }
+
+    .cards-section .card:nth-child(2) {
+        margin-top: 16px;
+    }
+
+    .cards-section .card:nth-child(3) {
+        margin-top: 32px;
+    }
+}
